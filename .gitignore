@@ -1,0 +1,4 @@
+output/
+coverage
+coverage.out
+*.exe
